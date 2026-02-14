@@ -1,0 +1,69 @@
+[[severity]]
+name = "critical"
+priority = 1
+keywords = ["outage", "down", "offline", "unavailable"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[severity]]
+name = "urgent"
+priority = 1
+keywords = []
+keywords_sensitive = ["URGENT", "CRITICAL", "EMERGENCY"]
+keywords_substring = []
+
+[[severity]]
+name = "high"
+priority = 2
+keywords = ["failed", "error", "rejected", "cannot"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[severity]]
+name = "medium"
+priority = 3
+keywords = ["issue", "problem", "slow"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[severity]]
+name = "low"
+priority = 4
+keywords = ["question", "inquiry"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[category]]
+name = "system"
+priority = 1
+keywords = ["server", "system", "database", "network"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[category]]
+name = "authentication"
+priority = 2
+keywords = ["login", "logout", "password", "access"]
+keywords_sensitive = []
+keywords_substring = ["auth"]
+
+[[category]]
+name = "payment"
+priority = 3
+keywords = ["payment", "transaction", "card", "refund"]
+keywords_sensitive = []
+keywords_substring = ["pay"]
+
+[[category]]
+name = "customer_service"
+priority = 4
+keywords = ["customer", "user", "support"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[category]]
+name = "orders"
+priority = 5
+keywords = ["order"]
+keywords_sensitive = []
+keywords_substring = []

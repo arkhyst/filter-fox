@@ -1,0 +1,170 @@
+{
+    "critical": [
+        {
+            "text": "CRITICAL: Authentication service down",
+            "categories": [
+                "authentication",
+                "system"
+            ]
+        },
+        {
+            "text": "EMERGENCY: Multiple payment transactions rejected",
+            "categories": [
+                "payment"
+            ]
+        },
+        {
+            "text": "URGENT: server cpu usage above 95%",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "System outage in EU region",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "Server offline in production",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "CRITICAL: Production database connection lost",
+            "categories": [
+                "system"
+            ]
+        }
+    ],
+    "high": [
+        {
+            "text": "User cannot login after password reset",
+            "categories": [
+                "authentication",
+                "customer"
+            ]
+        },
+        {
+            "text": "Login access denied for admin user",
+            "categories": [
+                "authentication",
+                "customer"
+            ]
+        },
+        {
+            "text": "Authentication token expired for multiple users",
+            "categories": [
+                "authentication"
+            ]
+        },
+        {
+            "text": "Payment failed: credit card rejected",
+            "categories": [
+                "payment"
+            ]
+        },
+        {
+            "text": "Payment gateway timeout",
+            "categories": [
+                "payment"
+            ]
+        },
+        {
+            "text": "Invoice generation failed",
+            "categories": [
+                "payment"
+            ]
+        },
+        {
+            "text": "Database connection error",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "API rate limit exceeded",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "Server memory usage at 98%",
+            "categories": [
+                "system"
+            ]
+        }
+    ],
+    "medium": [
+        {
+            "text": "Customer asks for refund, order #1234",
+            "categories": [
+                "payment",
+                "customer",
+                "orders"
+            ]
+        },
+        {
+            "text": "User asks how to update billing information",
+            "categories": [
+                "payment",
+                "customer"
+            ]
+        },
+        {
+            "text": "Slow page load times reported",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "Network latency issues in Asia region",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "Database query performance degraded",
+            "categories": [
+                "system"
+            ]
+        },
+        {
+            "text": "Customer service ticket escalation needed",
+            "categories": [
+                "system",
+                "customer"
+            ]
+        },
+        {
+            "text": "User reports incorrect order total",
+            "categories": [
+                "customer",
+                "orders"
+            ]
+        },
+        {
+            "text": "Customer complaining about shipping delay",
+            "categories": [
+                "customer",
+                "orders"
+            ]
+        }
+    ],
+    "low": [
+        {
+            "text": "Password reset email not received",
+            "categories": [
+                "authentication"
+            ]
+        },
+        {
+            "text": "User question about payment methods",
+            "categories": [
+                "payment",
+                "customer"
+            ]
+        }
+    ]
+}

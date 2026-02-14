@@ -1,0 +1,29 @@
+{
+  "messages": [
+    "User cannot login after password reset",
+    "Payment failed: credit card rejected",
+    "URGENT: server cpu usage above 95%",
+    "Customer asks for refund, order #1234",
+    "System outage in EU region",
+    "Database connection error",
+    "CRITICAL: Authentication service down",
+    "Slow page load times reported",
+    "User question about payment methods",
+    "Server offline in production",
+    "EMERGENCY: Multiple payment transactions rejected",
+    "Network latency issues in Asia region",
+    "User reports incorrect order total",
+    "Password reset email not received",
+    "API rate limit exceeded",
+    "Customer complaining about shipping delay",
+    "Server memory usage at 98%",
+    "Payment gateway timeout",
+    "Login access denied for admin user",
+    "Database query performance degraded",
+    "User asks how to update billing information",
+    "CRITICAL: Production database connection lost",
+    "Invoice generation failed",
+    "Customer service ticket escalation needed",
+    "Authentication token expired for multiple users"
+  ]
+}

@@ -1,0 +1,29 @@
+# Severity Levels: how critical/severe the message is
+
+[[severity]]
+name = "critical"
+priority = 1
+keywords = ["outage", "down", "offline", "unavailable"]
+keywords_sensitive = ["URGENT", "CRITICAL", "EMERGENCY"]
+keywords_substring = []
+
+[[severity]]
+name = "high"
+priority = 2
+keywords = ["failed", "rejected", "cannot", "error", "usage", "denied", "expired", "timeout", "exceeded"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[severity]]
+name = "medium"
+priority = 3
+keywords = ["asks", "issue", "problem", "slow", "latency", "degraded", "escalation", "incorrect", "shipping", "delay"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[severity]]
+name = "low"
+priority = 4
+keywords = ["question", "inquiry", "request", "received"]
+keywords_sensitive = []
+keywords_substring = []

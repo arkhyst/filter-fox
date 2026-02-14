@@ -1,0 +1,14 @@
+{
+  "messages": [
+    "User cannot login after password reset",
+    "Payment failed: credit card rejected",
+    "URGENT: server cpu usage above 95%",
+    "Customer asks for refund, order #1234",
+    "System outage in EU region",
+    "Database connection error",
+    "CRITICAL: Authentication service down",
+    "Slow page load times reported",
+    "User question about payment methods",
+    "Server offline in production"
+  ]
+}

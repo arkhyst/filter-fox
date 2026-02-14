@@ -1,0 +1,36 @@
+# Message Categories: what the message is about
+
+[[category]]
+name = "authentication"
+priority = 1
+keywords = ["login", "logout", "password", "reset", "access", "token"]
+keywords_sensitive = []
+keywords_substring = ["auth"]
+
+[[category]]
+name = "payment"
+priority = 2
+keywords = ["payment", "transaction", "card", "credit card", "refund", "gateway", "invoice", "billing"]
+keywords_sensitive = []
+keywords_substring = ["pay"]
+
+[[category]]
+name = "system"
+priority = 3
+keywords = ["server", "system", "cpu", "memory", "database", "region", "service", "network", "query", "performance", "page", "load", "api", "rate", "limit"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[category]]
+name = "customer"
+priority = 4
+keywords = ["customer", "user", "refund", "support", "question", "ticket", "reports", "complaining"]
+keywords_sensitive = []
+keywords_substring = []
+
+[[category]]
+name = "orders"
+priority = 5
+keywords = ["order", "shipping"]
+keywords_sensitive = []
+keywords_substring = []
